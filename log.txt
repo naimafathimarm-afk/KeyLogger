@@ -1,0 +1,2 @@
+this is a test run conducted to check the working of keylogger created.
+keylogger successfully records all the key strokes made by the victim.
